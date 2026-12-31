@@ -139,7 +139,7 @@ It was fascinating to learn that this now-uninhabited village was only abandoned
 Standing inside the caves at times, it was hard to believe that people had lived here until so recently, especially when you consider the harsh winter conditions.
 {{< /cycling-day >}}
 
-{{% cycling-day title="Day 6 - Down the Vorotan Gorge and the climb to Tatev 🚲" %}}
+{{< cycling-day title="Day 6 - Down the Vorotan Gorge and the climb to Tatev 🚲" >}}
 Depending on the weather, this was expected to become my last cycle ride in Armenia.
 
 Luckily, it was sunny.
@@ -158,10 +158,10 @@ One final intake of electrolytes and off we went.
 
 The two videos speak for themselves. The twenty-odd hairpins were actually much appreciated, as each one provided a few seconds of respite before the next section of climbing.
 
-I have added a link to a practical guide "[Tatev and the Wings of Tatev](https://armenia-sacra.com/en/blog/tatev-ailes-de-tatev-guide-pratique)" which I received from Niels & Anna Minakian a few months later.
+I have added a link to a practical guide <a href="https://armenia-sacra.com/en/blog/tatev-ailes-de-tatev-guide-pratique">Tatev and the Wings of Tatev</a>" which I recently received from Niels & Anna Minakian in Armenia.
 
 Just as I reached Tatev, it started to drizzle. We headed off for a hot chocolate and somewhere dry to wait until we could check into our hotel for the next two nights.
-{{% /cycling-day %}}
+{{< /cycling-day >}}
 
 {{< cycling-day title="Day 7 - Return to Yerevan 🚙" >}}
 We needed to return the car to Yerevan in time.
@@ -177,4 +177,4 @@ After all the climbing in southern Armenia, it would have been a rather nice way
 Once we reached Yerevan, we took the night train back to Tblisi to travel through Turkey. Sadly, the Armenia–Turkey 300km long land border has been closed mainly because of Turkey's support for Azerbaijan during the Nagorno-Karabakh conflict in 1993. Turkey continued denial of the Ottoman genocide in 1915 does not help the border reconciliation issue.
 {{< /cycling-day >}}
 
-Please enjoy the "[Armenia Travel Guide — 2027 Edition](https://armenia-sacra.com/en/armenia-guide)" for your plans to visit Armenia.
+Please enjoy the useful <a href="https://armenia-sacra.com/en/armenia-guide">Armenia Travel Guide — 2027 Edition</a> for your plan to visit Armenia.
