@@ -2,6 +2,7 @@
 featured_image : "20260516-134827.jpg"
 image_caption: "From Yerevan to Tatev"
 date : 2026-05-25T22:00:00Z
+lastmod: 2026-12-31T11:36:00Z
 title : "Cycling in Armenia, from Yerevan to Tatev"
 read_more_copy : "Read more about this ride in Armenia"
 layout: "single-tdt"
