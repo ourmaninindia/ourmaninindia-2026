@@ -19,7 +19,11 @@
         <p class="contents__description">{{ . }}</p>
       {{ end }}
       <time class="contents__date">{{ .Date.Format site.Params.date_format }}</time>  
-       
+{{ $date := .Date.Format site.Params.date_format }}
+{{ $lastmod := .Lastmod.Format site.Params.date_format }}
+{{ if ne $date $lastmod }}
+  <span class="contents__date">Updated: <time>{{ $lastmod }}</time></span>
+{{ end }}       
       <div class="contents__byline">
         <div class="reading-time">{{ .ReadingTime }} {{ i18n "min-read" }}</div>
         <details class="share-menu">
