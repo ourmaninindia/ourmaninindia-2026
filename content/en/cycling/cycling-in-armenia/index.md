@@ -139,7 +139,7 @@ It was fascinating to learn that this now-uninhabited village was only abandoned
 Standing inside the caves at times, it was hard to believe that people had lived here until so recently, especially when you consider the harsh winter conditions.
 {{< /cycling-day >}}
 
-{{< cycling-day title="Day 6 - Down the Vorotan Gorge and the climb to Tatev 🚲" >}}
+{{% cycling-day title="Day 6 - Down the Vorotan Gorge and the climb to Tatev 🚲" %}}
 Depending on the weather, this was expected to become my last cycle ride in Armenia.
 
 Luckily, it was sunny.
@@ -161,7 +161,7 @@ The two videos speak for themselves. The twenty-odd hairpins were actually much 
 I have added a link to a practical guide "[Tatev and the Wings of Tatev](https://armenia-sacra.com/en/blog/tatev-ailes-de-tatev-guide-pratique)" which I received from Niels & Anna Minakian a few months later.
 
 Just as I reached Tatev, it started to drizzle. We headed off for a hot chocolate and somewhere dry to wait until we could check into our hotel for the next two nights.
-{{< /cycling-day >}}
+{{% /cycling-day %}}
 
 {{< cycling-day title="Day 7 - Return to Yerevan 🚙" >}}
 We needed to return the car to Yerevan in time.
