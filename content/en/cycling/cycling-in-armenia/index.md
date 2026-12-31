@@ -158,9 +158,9 @@ One final intake of electrolytes and off we went.
 
 The two videos speak for themselves. The twenty-odd hairpins were actually much appreciated, as each one provided a few seconds of respite before the next section of climbing.
 
-I have added a link to a practical guide <a href="https://armenia-sacra.com/en/blog/tatev-ailes-de-tatev-guide-pratique">Tatev and the Wings of Tatev</a>" which I recently received from Niels & Anna Minakian in Armenia.
-
 Just as I reached Tatev, it started to drizzle. We headed off for a hot chocolate and somewhere dry to wait until we could check into our hotel for the next two nights.
+
+Note: I am adding a link to a practical guide <a href="https://armenia-sacra.com/en/blog/tatev-ailes-de-tatev-guide-pratique">Tatev and the Wings of Tatev</a>" which I recently received from Niels & Anna Minakian in Armenia.
 {{< /cycling-day >}}
 
 {{< cycling-day title="Day 7 - Return to Yerevan 🚙" >}}
@@ -177,4 +177,4 @@ After all the climbing in southern Armenia, it would have been a rather nice way
 Once we reached Yerevan, we took the night train back to Tblisi to travel through Turkey. Sadly, the Armenia–Turkey 300km long land border has been closed mainly because of Turkey's support for Azerbaijan during the Nagorno-Karabakh conflict in 1993. Turkey continued denial of the Ottoman genocide in 1915 does not help the border reconciliation issue.
 {{< /cycling-day >}}
 
-Please enjoy the useful <a href="https://armenia-sacra.com/en/armenia-guide">Armenia Travel Guide — 2027 Edition</a> for your plan to visit Armenia.
+Please enjoy the useful <a href="https://armenia-sacra.com/en/armenia-guide">Armenia Travel Guide — 2027 Edition</a> for your plan to visit Armenia!
